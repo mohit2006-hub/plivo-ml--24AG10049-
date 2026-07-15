@@ -1,0 +1,7 @@
+eot_data/
+eot_handout/
+eot_handout.zip
+starter.zip
+__pycache__/
+*.pyc
+.DS_Store
