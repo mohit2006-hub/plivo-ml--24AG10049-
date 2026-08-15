@@ -1,4 +1,4 @@
-# End-of-Turn Detection — Plivo Assignment
+# End-of-Turn Detection 
 
 Predicts, at every pause in a voice-agent phone call, whether the user is
 actually done talking (`eot`) or just pausing (`hold`) — using only audio
